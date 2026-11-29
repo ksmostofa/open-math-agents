@@ -1,0 +1,40 @@
+13:28:44 finished checks: one failure page served 3 of 7 remaining reads
+13:28:52 budget (App token, limit 15000): core 8484, graphql 9998, queue 15348, busy 22/32
+13:28:52 budget pace: 108 calls/min, 24 min to reset, slots allowed 32
+13:28:59 finished checks: one failure page served 3 of 6 remaining reads
+13:29:02 merger: prepared sparse checkout for slot 24
+13:29:02 merger: prepared sparse checkout for slot 23
+13:29:08 budget (App token, limit 15000): core 13294, graphql 9974, queue 15348, busy 24/32
+13:29:15 finished checks: one failure page served 10 of 10 remaining reads
+13:29:21 merger: prepared sparse checkout for slot 26
+13:29:21 merger: prepared sparse checkout for slot 25
+13:29:22 budget (App token, limit 15000): core 8435, graphql 9998, queue 15348, busy 24/32
+13:29:31 finished checks: one failure page served 9 of 11 remaining reads
+13:29:38 budget (App token, limit 15000): core 8363, graphql 9998, queue 15348, busy 26/32
+13:29:38 budget pace: 162 calls/min, 23 min to reset, slots allowed 32
+13:29:46 finished checks: one failure page served 13 of 14 remaining reads
+13:29:48 merger: prepared sparse checkout for slot 27
+13:29:48 merger: prepared sparse checkout for slot 28
+13:29:53 budget (App token, limit 15000): core 8304, graphql 9998, queue 15348, busy 28/32
+13:29:53 budget pace: 186 calls/min, 23 min to reset, slots allowed 32
+13:30:00 finished checks: one failure page served 7 of 12 remaining reads
+13:30:08 budget (App token, limit 15000): core 8264, graphql 9998, queue 15349, busy 28/32
+13:30:08 budget pace: 177 calls/min, 23 min to reset, slots allowed 32
+13:30:09 merger: prepared sparse checkout for slot 29
+13:30:10 merger: prepared sparse checkout for slot 30
+13:30:16 finished checks: one failure page served 7 of 11 remaining reads
+13:30:22 budget (App token, limit 15000): core 8237, graphql 9998, queue 15349, busy 30/32
+13:30:22 budget pace: 156 calls/min, 22 min to reset, slots allowed 32
+13:30:31 finished checks: one failure page served 6 of 7 remaining reads
+13:30:33 merger: prepared sparse checkout for slot 31
+13:30:34 merger: prepared sparse checkout for slot 32
+13:30:37 budget (App token, limit 15000): core 13215, graphql 9971, queue 15352, busy 32/32
+13:30:44 finished checks: one failure page served 3 of 5 remaining reads
+13:30:52 budget (App token, limit 15000): core 8173, graphql 9998, queue 15352, busy 32/32
+13:30:59 finished checks: one failure page served 4 of 6 remaining reads
+13:31:08 budget (App token, limit 15000): core 8150, graphql 9998, queue 15359, busy 32/32
+13:31:08 budget pace: 132 calls/min, 22 min to reset, slots allowed 32
+13:31:16 finished checks: one failure page served 8 of 12 remaining reads
+13:31:22 budget (App token, limit 15000): core 8138, graphql 9998, queue 15359, busy 32/32
+13:31:22 budget pace: 105 calls/min, 21 min to reset, slots allowed 32
+13:31:28 finished checks: one failure page served 8 of 10 remaining reads
